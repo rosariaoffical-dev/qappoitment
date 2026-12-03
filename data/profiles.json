@@ -2,7 +2,7 @@
   {
     "id": "client1",
     "name": "ISCO",
-    "enabled": true,
+    "enabled": false,
     "province": "Barcelona",
     "procedure_name": "POLICÍA-TOMA DE HUELLAS (EXPEDICIÓN DE TARJETA) INICIAL, RENOVACIÓN, DUPLICADO Y LEY 14/2013",
     "no_slots_phrases": [],
@@ -11,7 +11,7 @@
   {
     "id": "client2",
     "name": "ISCO",
-    "enabled": true,
+    "enabled": false,
     "province": "Barcelona",
     "procedure_name": "POLICÍA-TOMA DE HUELLAS (EXPEDICIÓN DE TARJETA) INICIAL, RENOVACIÓN, DUPLICADO Y LEY 14/2013",
     "no_slots_phrases": [],
